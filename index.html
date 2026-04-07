@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chatbot UI</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container-fluid">
+  <div class="row">
+
+    <!-- Sidebar -->
+    <div class="col-md-3 sidebar">
+      <h4>ChatBot</h4>
+      <button class="btn btn-primary w-100 mb-3">+ New Chat</button>
+      <ul>
+        <li>Chat 1</li>
+        <li>Chat 2</li>
+      </ul>
+    </div>
+
+    <!-- Chat Area -->
+    <div class="col-md-9 chat-area d-flex flex-column">
+
+      <!-- Welcome Screen -->
+      <div id="welcome" class="text-center mt-5">
+        <h2>Welcome 🤖</h2>
+        <p>Start chatting!</p>
+      </div>
+
+      <!-- Chat Box -->
+      <div id="chat-box" class="flex-grow-1 p-3 d-none"></div>
+
+      <!-- Input -->
+      <div class="p-3 d-flex">
+        <textarea id="message" class="form-control me-2" placeholder="Type message"></textarea>
+        <button id="sendBtn" class="btn btn-success">Send</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
